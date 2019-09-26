@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_ecs.Common", "prototype_ecs.Common\prototype_ecs.Common.shproj", "{8BADB61E-2436-4D9C-8466-217B9BFABDEF}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_ecs.NetCoreApp", "prototype_ecs.NetCoreApp\prototype_ecs.NetCoreApp.shproj", "{83AFEFDA-EC4D-436C-BDEA-B56E69C75AF5}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_ecs.Unity", "prototype_ecs.Unity\prototype_ecs.Unity.shproj", "{1805F3E9-7576-46D7-ADE1-E555C72DA7A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "prototype_ecs_debug", "prototype_ecs_debug\prototype_ecs_debug.csproj", "{6E416946-461C-47D4-AF31-8F6F58C279D1}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_services", "..\prototype_services\prototype_services\prototype_services.shproj", "{17C948C2-A9E2-4F2A-B891-58A8737B4F6D}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_models", "..\prototype_models\prototype_models\prototype_models.shproj", "{1C139FF6-DFA0-48A6-9309-F29929E71CCB}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_config", "..\prototype_config\prototype_config\prototype_config.shproj", "{DF4EA7DB-9414-48A2-B593-639175DCBC7F}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_serializers", "..\prototype_serializers\prototype_serializers\prototype_serializers.shproj", "{66FE689E-6BB6-4A8A-A3DF-07B50C8A8530}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "prototype_storage", "..\prototype_storage\prototype_storage\prototype_storage.shproj", "{DB0B6353-88CB-46C0-94FF-E92BF1D6A494}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		NetCoreApp|Any CPU = NetCoreApp|Any CPU
+		Unity|Any CPU = Unity|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{83AFEFDA-EC4D-436C-BDEA-B56E69C75AF5}.NetCoreApp|Any CPU.ActiveCfg = NetCoreApp|Any CPU
+		{83AFEFDA-EC4D-436C-BDEA-B56E69C75AF5}.NetCoreApp|Any CPU.Build.0 = NetCoreApp|Any CPU
+		{6E416946-461C-47D4-AF31-8F6F58C279D1}.NetCoreApp|Any CPU.ActiveCfg = NetCoreApp|Any CPU
+		{6E416946-461C-47D4-AF31-8F6F58C279D1}.NetCoreApp|Any CPU.Build.0 = NetCoreApp|Any CPU
+		{6E416946-461C-47D4-AF31-8F6F58C279D1}.Unity|Any CPU.ActiveCfg = Unity|Any CPU
+		{6E416946-461C-47D4-AF31-8F6F58C279D1}.Unity|Any CPU.Build.0 = Unity|Any CPU
+		{17C948C2-A9E2-4F2A-B891-58A8737B4F6D}.NetCoreApp|Any CPU.ActiveCfg = NetCoreApp|Any CPU
+		{17C948C2-A9E2-4F2A-B891-58A8737B4F6D}.NetCoreApp|Any CPU.Build.0 = NetCoreApp|Any CPU
+		{17C948C2-A9E2-4F2A-B891-58A8737B4F6D}.Unity|Any CPU.ActiveCfg = Unity|Any CPU
+		{17C948C2-A9E2-4F2A-B891-58A8737B4F6D}.Unity|Any CPU.Build.0 = Unity|Any CPU
+		{1C139FF6-DFA0-48A6-9309-F29929E71CCB}.NetCoreApp|Any CPU.ActiveCfg = NetCoreApp|Any CPU
+		{1C139FF6-DFA0-48A6-9309-F29929E71CCB}.NetCoreApp|Any CPU.Build.0 = NetCoreApp|Any CPU
+		{1C139FF6-DFA0-48A6-9309-F29929E71CCB}.Unity|Any CPU.ActiveCfg = Unity|Any CPU
+		{1C139FF6-DFA0-48A6-9309-F29929E71CCB}.Unity|Any CPU.Build.0 = Unity|Any CPU
+		{DF4EA7DB-9414-48A2-B593-639175DCBC7F}.NetCoreApp|Any CPU.ActiveCfg = NetCoreApp|Any CPU
+		{DF4EA7DB-9414-48A2-B593-639175DCBC7F}.NetCoreApp|Any CPU.Build.0 = NetCoreApp|Any CPU
+		{DF4EA7DB-9414-48A2-B593-639175DCBC7F}.Unity|Any CPU.ActiveCfg = Unity|Any CPU
+		{DF4EA7DB-9414-48A2-B593-639175DCBC7F}.Unity|Any CPU.Build.0 = Unity|Any CPU
+	EndGlobalSection
+EndGlobal
