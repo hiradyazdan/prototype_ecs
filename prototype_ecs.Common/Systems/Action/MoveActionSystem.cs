@@ -32,10 +32,19 @@ namespace prototype_ecs.Systems.Action
                 
                 _moveCommandEntity = _commandContext.CreateEntity();
                 
+#if NETCOREAPP
+                _moveCommandEntity.AddConnectedPeer(entity.connectedPeer.Value);
+#endif
+                
                 _moveCommandEntity.AddId(entity.id.Value);
                 _moveCommandEntity.AddActorId(entity.actorId.Value);
                 _moveCommandEntity.AddMovePosition(entity.position.Value);
+                
+                _moveCommandEntity.isPlayer = entity.isPlayer;
+                _moveCommandEntity.isLocal = entity.isLocal;
+                
                 _moveCommandEntity.isMoveStarted = entity.isMoveStarted;
+                _moveCommandEntity.isIdle = entity.isIdle;
                 
                 entity.isDestroyed = true;
             }

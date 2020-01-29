@@ -12,12 +12,15 @@ namespace prototype_ecs.Features
                 case "Game Feature":
                 case "Network Feature":
                     Add(new RegisterLogServiceSystem(contexts, services.Log));
-                    Add(new RegisterNetworkServiceSystem(contexts, services.Network));
 #if UNITY
                     Add(new RegisterInputServiceSystem(contexts, services.Input));
                     Add(new RegisterCameraServiceSystem(contexts, services.Camera));
                     Add(new RegisterViewServiceSystem(contexts, services.View));
+#elif NETCOREAPP
+                    Add(new RegisterCrudServiceSystem(contexts, services.Crud));
 #endif
+                    Add(new RegisterRelayServiceSystem(contexts, services.Relay));
+                    Add(new RegisterStorageServiceSystem(contexts, services.Storage));
                 break;
                 
                 default:

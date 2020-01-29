@@ -28,10 +28,18 @@ namespace prototype_ecs.Systems.Command
                 
                 _coreEntity = CoreContext.GetEntityWithId(entity.id.Value);
                 
+#if NETCOREAPP
+                _coreEntity.ReplaceConnectedPeer(entity.connectedPeer.Value);
+#endif
+                
                 if(_coreEntity == null) continue;
                 
                 _coreEntity.ReplaceActorId(entity.actorId.Value);
                 _coreEntity.ReplaceMovePosition(entity.movePosition.Value);
+                
+                _coreEntity.isPlayer = entity.isPlayer;
+                _coreEntity.isLocal = entity.isLocal;
+                _coreEntity.isIdle = entity.isIdle;
                 
                 _coreEntity.isMoveStarted = entity.isMoveStarted;
                 

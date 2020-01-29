@@ -15,22 +15,25 @@ public static class CommandComponentsLookup {
     public const int CommandSpawnPositionListener = 4;
     public const int CommandSpawnStartedListener = 5;
     public const int ActorId = 6;
-    public const int Destroyed = 7;
-    public const int ElapsedTime = 8;
-    public const int Enemy = 9;
-    public const int Id = 10;
-    public const int Local = 11;
-    public const int MoveCompleted = 12;
-    public const int MovePosition = 13;
-    public const int MoveStarted = 14;
-    public const int Player = 15;
-    public const int Position = 16;
-    public const int SocialId = 17;
-    public const int SpawnPosition = 18;
-    public const int SpawnStarted = 19;
-    public const int TouchDown = 20;
+    public const int ConnectedPeer = 7;
+    public const int Destroyed = 8;
+    public const int ElapsedTime = 9;
+    public const int Enemy = 10;
+    public const int Id = 11;
+    public const int Idle = 12;
+    public const int Local = 13;
+    public const int MoveCompleted = 14;
+    public const int MovePosition = 15;
+    public const int MoveStarted = 16;
+    public const int Player = 17;
+    public const int Position = 18;
+    public const int QuitStarted = 19;
+    public const int SocialId = 20;
+    public const int SpawnPosition = 21;
+    public const int SpawnStarted = 22;
+    public const int TouchDown = 23;
 
-    public const int TotalComponents = 21;
+    public const int TotalComponents = 24;
 
     public static readonly string[] componentNames = {
         "CommandMoveCompletedListener",
@@ -40,16 +43,19 @@ public static class CommandComponentsLookup {
         "CommandSpawnPositionListener",
         "CommandSpawnStartedListener",
         "ActorId",
+        "ConnectedPeer",
         "Destroyed",
         "ElapsedTime",
         "Enemy",
         "Id",
+        "Idle",
         "Local",
         "MoveCompleted",
         "MovePosition",
         "MoveStarted",
         "Player",
         "Position",
+        "QuitStarted",
         "SocialId",
         "SpawnPosition",
         "SpawnStarted",
@@ -64,16 +70,19 @@ public static class CommandComponentsLookup {
         typeof(CommandSpawnPositionListenerComponent),
         typeof(CommandSpawnStartedListenerComponent),
         typeof(prototype_ecs.Components.ActorIdComponent),
+        typeof(prototype_ecs.Components.ConnectedPeerComponent),
         typeof(prototype_ecs.Components.DestroyedComponent),
         typeof(prototype_ecs.Components.ElapsedTimeComponent),
         typeof(prototype_ecs.Components.EnemyComponent),
         typeof(prototype_ecs.Components.IdComponent),
+        typeof(prototype_ecs.Components.IdleComponent),
         typeof(prototype_ecs.Components.LocalComponent),
         typeof(prototype_ecs.Components.MoveCompletedComponent),
         typeof(prototype_ecs.Components.MovePositionComponent),
         typeof(prototype_ecs.Components.MoveStartedComponent),
         typeof(prototype_ecs.Components.PlayerComponent),
         typeof(prototype_ecs.Components.PositionComponent),
+        typeof(prototype_ecs.Components.QuitStartedComponent),
         typeof(prototype_ecs.Components.SocialIdComponent),
         typeof(prototype_ecs.Components.SpawnPositionComponent),
         typeof(prototype_ecs.Components.SpawnStartedComponent),

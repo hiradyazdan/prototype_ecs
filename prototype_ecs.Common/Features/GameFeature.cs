@@ -1,8 +1,9 @@
-using prototype_ecs.Features.Input;
 using prototype_services;
 
 namespace prototype_ecs.Features
 {
+    using Input;
+    
     public sealed class GameFeature : Feature
     {
         public GameFeature(Contexts contexts, ISharedServiceCollection services, string name) : base(name)

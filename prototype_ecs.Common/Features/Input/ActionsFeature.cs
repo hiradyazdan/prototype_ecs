@@ -10,6 +10,10 @@ namespace prototype_ecs.Features.Input
             
             Add(new SpawnActionSystem(contexts));
             Add(new MoveActionSystem(contexts));
+
+#if NETCOREAPP
+            Add(new QuitActionSystem(contexts));
+#endif
         }
     }
 }

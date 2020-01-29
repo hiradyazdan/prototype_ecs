@@ -19,32 +19,37 @@ public static class CoreComponentsLookup {
     public const int ApplicationService = 8;
     public const int CameraService = 9;
     public const int ConfigurationService = 10;
-    public const int Damage = 11;
-    public const int Destroyed = 12;
-    public const int Direction = 13;
-    public const int ElapsedTime = 14;
-    public const int Enemy = 15;
-    public const int Health = 16;
-    public const int Id = 17;
-    public const int InputService = 18;
-    public const int Local = 19;
-    public const int LogService = 20;
-    public const int MoveCompleted = 21;
-    public const int MovePosition = 22;
-    public const int MoveStarted = 23;
-    public const int NetworkService = 24;
-    public const int PhysicsService = 25;
-    public const int Player = 26;
-    public const int Position = 27;
-    public const int SocialId = 28;
-    public const int SpawnCompleted = 29;
-    public const int SpawnPosition = 30;
-    public const int SpawnStarted = 31;
-    public const int TimeService = 32;
-    public const int TouchDown = 33;
-    public const int ViewService = 34;
+    public const int ConnectedPeer = 11;
+    public const int CrudService = 12;
+    public const int Damage = 13;
+    public const int Destroyed = 14;
+    public const int Direction = 15;
+    public const int ElapsedTime = 16;
+    public const int Enemy = 17;
+    public const int Health = 18;
+    public const int Id = 19;
+    public const int Idle = 20;
+    public const int InputService = 21;
+    public const int Local = 22;
+    public const int LogService = 23;
+    public const int MoveCompleted = 24;
+    public const int MovePosition = 25;
+    public const int MoveStarted = 26;
+    public const int PhysicsService = 27;
+    public const int Player = 28;
+    public const int Position = 29;
+    public const int QuitStarted = 30;
+    public const int RelayService = 31;
+    public const int SocialId = 32;
+    public const int SpawnCompleted = 33;
+    public const int SpawnPosition = 34;
+    public const int SpawnStarted = 35;
+    public const int StorageService = 36;
+    public const int TimeService = 37;
+    public const int TouchDown = 38;
+    public const int ViewService = 39;
 
-    public const int TotalComponents = 35;
+    public const int TotalComponents = 40;
 
     public static readonly string[] componentNames = {
         "CoreMoveCompletedListener",
@@ -58,6 +63,8 @@ public static class CoreComponentsLookup {
         "ApplicationService",
         "CameraService",
         "ConfigurationService",
+        "ConnectedPeer",
+        "CrudService",
         "Damage",
         "Destroyed",
         "Direction",
@@ -65,20 +72,23 @@ public static class CoreComponentsLookup {
         "Enemy",
         "Health",
         "Id",
+        "Idle",
         "InputService",
         "Local",
         "LogService",
         "MoveCompleted",
         "MovePosition",
         "MoveStarted",
-        "NetworkService",
         "PhysicsService",
         "Player",
         "Position",
+        "QuitStarted",
+        "RelayService",
         "SocialId",
         "SpawnCompleted",
         "SpawnPosition",
         "SpawnStarted",
+        "StorageService",
         "TimeService",
         "TouchDown",
         "ViewService"
@@ -96,6 +106,8 @@ public static class CoreComponentsLookup {
         typeof(prototype_ecs.Components.ApplicationServiceComponent),
         typeof(prototype_ecs.Components.CameraServiceComponent),
         typeof(prototype_ecs.Components.ConfigurationServiceComponent),
+        typeof(prototype_ecs.Components.ConnectedPeerComponent),
+        typeof(prototype_ecs.Components.CrudServiceComponent),
         typeof(prototype_ecs.Components.DamageComponent),
         typeof(prototype_ecs.Components.DestroyedComponent),
         typeof(prototype_ecs.Components.DirectionComponent),
@@ -103,20 +115,23 @@ public static class CoreComponentsLookup {
         typeof(prototype_ecs.Components.EnemyComponent),
         typeof(prototype_ecs.Components.HealthComponent),
         typeof(prototype_ecs.Components.IdComponent),
+        typeof(prototype_ecs.Components.IdleComponent),
         typeof(prototype_ecs.Components.InputServiceComponent),
         typeof(prototype_ecs.Components.LocalComponent),
         typeof(prototype_ecs.Components.LogServiceComponent),
         typeof(prototype_ecs.Components.MoveCompletedComponent),
         typeof(prototype_ecs.Components.MovePositionComponent),
         typeof(prototype_ecs.Components.MoveStartedComponent),
-        typeof(prototype_ecs.Components.NetworkServiceComponent),
         typeof(prototype_ecs.Components.PhysicsServiceComponent),
         typeof(prototype_ecs.Components.PlayerComponent),
         typeof(prototype_ecs.Components.PositionComponent),
+        typeof(prototype_ecs.Components.QuitStartedComponent),
+        typeof(prototype_ecs.Components.RelayServiceComponent),
         typeof(prototype_ecs.Components.SocialIdComponent),
         typeof(prototype_ecs.Components.SpawnCompletedComponent),
         typeof(prototype_ecs.Components.SpawnPositionComponent),
         typeof(prototype_ecs.Components.SpawnStartedComponent),
+        typeof(prototype_ecs.Components.StorageServiceComponent),
         typeof(prototype_ecs.Components.TimeServiceComponent),
         typeof(prototype_ecs.Components.TouchDownComponent),
         typeof(prototype_ecs.Components.ViewServiceComponent)

@@ -10,6 +10,10 @@ namespace prototype_ecs.Features.Input
             
             Add(new SpawnCommandSystem(contexts));
             Add(new MoveCommandSystem(contexts));
+            
+#if NETCOREAPP
+            Add(new QuitCommandSystem(contexts));
+#endif
         }
     }
 }

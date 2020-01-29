@@ -40,32 +40,6 @@ namespace prototype_ecs.Components
         public float Value { get; set; }
     }
     
-#if UNITY
-    [Action]
-    public sealed class TouchMovedComponent : IComponent
-    {
-        public Touch Value { get; set; }
-    }
-    
-    [Action]
-    public sealed class TouchStationaryComponent : IComponent
-    {
-        public Touch Value { get; set; }
-    }
-    
-    [Action]
-    public sealed class TouchUpComponent : IComponent
-    {
-        public Touch Value { get; set; }
-    }
-    
-    [Action]
-    public sealed class TouchCanceledComponent : IComponent
-    {
-        public Touch Value { get; set; }
-    }
-#endif
-    
     [Action, Command, Core]
     public sealed class IdComponent : IComponent {
         [PrimaryEntityIndex]
@@ -103,4 +77,43 @@ namespace prototype_ecs.Components
     
     [Action, Command, Core, Event(EventTarget.Self)]
     public sealed class MoveCompletedComponent : IComponent {}
+    
+#if UNITY
+    [Action]
+    public sealed class TouchMovedComponent : IComponent
+    {
+        public Touch Value { get; set; }
+    }
+    
+    [Action]
+    public sealed class TouchStationaryComponent : IComponent
+    {
+        public Touch Value { get; set; }
+    }
+    
+    [Action]
+    public sealed class TouchUpComponent : IComponent
+    {
+        public Touch Value { get; set; }
+    }
+    
+    [Action]
+    public sealed class TouchCanceledComponent : IComponent
+    {
+        public Touch Value { get; set; }
+    }
+#endif
+    
+#if NETCOREAPP
+    [Action, Command, Core]
+    public sealed class ConnectedPeerComponent : IComponent {
+        public LiteNetLib.NetPeer Value { get; set; }
+    }
+    
+    [Action, Command, Core]
+    public sealed class IdleComponent : IComponent {}
+    
+    [Action, Command, Core]
+    public sealed class QuitStartedComponent : IComponent {}
+#endif
 }

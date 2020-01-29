@@ -42,15 +42,27 @@ namespace prototype_ecs.Components
     }
     
     [Core, Unique]
-    public sealed class NetworkServiceComponent : IComponent
+    public sealed class RelayServiceComponent : IComponent
     {
-        public INetworkService Instance { get; set; }
+        public IRelayService Instance { get; set; }
+    }
+    
+    [Core, Unique]
+    public sealed class CrudServiceComponent : IComponent
+    {
+        public ICrudService Instance { get; set; }
     }
     
     [Core, Unique]
     public sealed class PhysicsServiceComponent : IComponent
     {
         public IPhysicsService Instance { get; set; }
+    }
+    
+    [Core, Unique]
+    public sealed class StorageServiceComponent : IComponent
+    {
+        public IStorageService Instance { get; set; }
     }
     
     [Core, Unique]

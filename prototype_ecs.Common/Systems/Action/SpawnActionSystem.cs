@@ -32,6 +32,10 @@ namespace prototype_ecs.Systems.Action
                 
                 _commandEntity = _commandContext.CreateEntity();
                 
+#if NETCOREAPP
+                _commandEntity.AddConnectedPeer(entity.connectedPeer.Value);
+#endif
+                
                 _commandEntity.AddId(entity.id.Value);
                 
                 if (entity.hasSocialId)
@@ -46,6 +50,7 @@ namespace prototype_ecs.Systems.Action
                 _commandEntity.isLocal = entity.isLocal;
                 
                 _commandEntity.isSpawnStarted = entity.isSpawnStarted;
+                _commandEntity.isIdle = entity.isIdle;
                 
                 entity.isDestroyed = true;
             }
